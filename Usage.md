@@ -23,7 +23,6 @@ Copyright (c) 2022 Charahiro-tan
 作者または著作権者は、契約行為、不法行為、またはそれ以外であろうと、ソフトウェアに起因または関連し、あるいはソフトウェアの使用またはその他の扱いによって生じる一切の請求、損害、その他の義務について何らの責任も負わないものとします。
 ```
 ## 本題
-使用した時点で上の注意事項を理解したとみなします。  
-  
 必要なもの: Googleアカウント、音声認識に対応したブラウザ
-使い方: アクセスするだけ
+使い方: 下記にアクセスするだけ  
+https://script.google.com/macros/s/AKfycbzSzVnROMCGFvbhjDG7_VLMAjTQxArhLOD4ZScINu-vkaJEm7axll1aP7PIHjaOudAG/exec
