@@ -4,7 +4,7 @@
 個人的見解は一切責任持てません。
 |名前|ライセンス・利用規約|超個人的<br>商用利用可否|
 |:---:|:---:|:---:|
-|Google Apps Script<br>(プラットフォーム、翻訳)|[Google Apps Script 追加利用規約](https://developers.google.com/apps-script/terms)<br>[Googleの利用規約](https://policies.google.com/terms)|Googleのツールなんて仕事で使ってなんぼでしょ|
+|Google Apps Script<br>(プラットフォーム、翻訳)|[Google Apps Script 追加利用規約](https://developers.google.com/apps-script/terms)<br>[Googleの利用規約](https://policies.google.com/terms)|Googleのツールみんな仕事で使ってるでしょ？|
 |Web Speech API|ブラウザによる<br>ChromeならGoogle、EdgeならMicrosoft|これ使った文字起こしソフト売ってたりする。しらんけど。|
 |フォント|Google Fontsより、使ってるのはすべて[Open Font License](https://scripts.sil.org/cms/scripts/page.php?site_id=nrsi&id=OFL)|大丈夫。しらんけど。|
 |[sanitize.css](https://github.com/csstools/sanitize.css)<br>(スタイルシート)|[CC0-1.0 license](https://github.com/csstools/sanitize.css/blob/main/LICENSE.md)|CC0-1.0はいかなる権利も保有しないライセンス|
